@@ -1,3 +1,12 @@
+### 6/25/16
+
+- Fixed cross-scene grid bug
+- Added Save/Load buttons
+- Implemented file serialization
+- Moved map data into class
+- Added SaveLoad class to handle saving/loading
+- Worked on UI
+
 ### 6/11/16
 
 - Set up GitHub
