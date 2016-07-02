@@ -1,3 +1,11 @@
+### 7/2/16
+
+- Learned about git on command line
+- Fixed Save/Load buttons (they were not saved last time)
+- Added walls for wall grid
+- Discovered weird bug (2 grids, different heights, no origin of the second)
+- REMINDER: use fixed branch when committing changes
+
 ### 6/25/16
 
 - Fixed cross-scene grid bug
