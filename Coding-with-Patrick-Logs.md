@@ -1,3 +1,13 @@
+### 8/28/16
+
+- Working on object placement
+- Created ObjectPlacementController script
+- Made a sensitivity formula for object placement
+- Made an object for placing
+- Made world-to-screen conversions in the code
+- Fixed monodevelop (Wrong reference)
+- Added sensitivity and offset components to ObjectPlacementController
+
 ### 7/2/16
 
 - Learned about git on command line
