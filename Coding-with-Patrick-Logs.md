@@ -1,6 +1,16 @@
+### 9/4/16
+
+- Created a plane-based object placement mode using raycasting
+- Added camera rotation capability
+- Added ability to move relative to camera rotation
+- Learned about Debug.drawLine to see our raycasts
+- Learned about layers and "ignore raycast" layers
+- Learned how to create transparent objects using invisible materials
+- Reworked a lot of scripts (ObjectPlacementController, CameraController)
+
 ### 8/28/16
 
-- Working on object placement
+- Worked on object placement
 - Created ObjectPlacementController script
 - Made a sensitivity formula for object placement
 - Made an object for placing
