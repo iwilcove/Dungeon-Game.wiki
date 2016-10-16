@@ -1,3 +1,10 @@
+### 10/16/16
+
+- Added saving/loading of objects
+- Created a save/load controller to do both the grid and objects
+- Fixed placing the grid tiles
+- Learned how to use lists in C#
+
 ### 9/4/16
 
 - Created a plane-based object placement mode using raycasting
